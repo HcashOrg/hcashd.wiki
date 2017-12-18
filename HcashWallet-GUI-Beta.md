@@ -1,6 +1,6 @@
 > **Notice**: HashWallet GUI mainnet test version is only for test. The Hcash from CPU solo mining, CPU mining or transactions, is only for test.   
 
-### 1. Download HcashWallet GUI mainnet test version.
+### 1. Download HcashWallet GUI mainnet beta version.
 Please download the latest version from [https://github.com/HcashOrg/hcashwallet/releases](https://github.com/HcashOrg/hcashwallet/releases).  
 + Windows\_X64 version can be running on 64-bit Windows.  
 + Windows\_X86 version can be running on 32-bit Windows.  
