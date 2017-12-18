@@ -22,7 +22,7 @@ Please download the latest version from [https://github.com/HcashOrg/hcashwallet
 1. Setting CPU PoW mining threads  
 ![set threads](images/user-guides/wallet-gui/en/3-1-1.png)  
 2. Press start, and start CPU mining  
-![start mining](images/user-guides/wallet-gui/en/3-2-1.png)  
+![start mining](images/user-guides/wallet-gui/en/3-1-2.png)  
 #### Method 2: Request Hcash for test from Dev. team  
 Please send your hcash wallet address to **hypercash@qq.com** or **hypercashcn@gmail.com** (please choose only one email address). And then Dev. team will send you 100 hcash for test.  
 
