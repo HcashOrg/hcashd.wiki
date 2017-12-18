@@ -37,28 +37,37 @@
 PoS购票所花的Hcash，并不是转账给任何人，这些Hcash，还是归你所有，只是被暂时锁定，以后会自动归还。PoS购票仅仅需要花费非常少量的交易费用。  
 
 PoS购票后，如果你的投票被选中，你将会有一笔PoS挖矿奖励。
-![](images/wallet-guides/cn/4-1-1.png)  
-![](images/wallet-guides/cn/4-1-2.png)    
+![PoS挖矿奖励1](images/wallet-guides/cn/4-1-1.png)  
+![PoS挖矿奖励2](images/wallet-guides/cn/4-1-2.png)    
 ### 5. 转账交易
-![](images/wallet-guides/cn/)
+![转账交易](images/wallet-guides/cn/5-1-1.png)
 ### 6. 测试抗量子功能特性  
 Hcash主链底层代码已经支持抗量子加密特性，同时也兼容非抗量子加密特性，用户可以自主选择，在这两种特性中灵活选择。主要体现在，抗量子特性的钱包地址是以“Hb”开头，其他钱包地址是非抗量子特性。用户可以在抗量子特性或者非抗量子特性的钱包地址中灵活转移Hcash。
+
 > + 目前，**抗量子特性功能**需要通过**命令行**来执行。  
 > + 抗量子特性地址 ： 以Hb开头  
 > + 普通ECDSA地址： 以Hs开头  
 
 测试步骤：  
   1. 点击命令行按钮，进入命令行模式  
-  2. 查看钱包抗量子特性账户（账户名为： `postquantum`, 命令：`hcashctl--wallet listaccounts`）  
-  3. 获取抗量子特性地址（地址以`Hb`开头，命令： `hcashctl --wallet getnewaddress postquantum`）  
-  4. 向抗量子特性地址转账，转账发起者可以是抗量子特性账户，也可以是非抗量子账户（命令： `hcashctl --wallet sendtoaddress “Hb开头地址” “金额”`，返回值为： 交易ID）
+    ![命令行模式](images/wallet-guides/cn/6-1-1.png)  
+  2. 查看钱包抗量子特性账户（账户名为： `postquantum`, 命令：`hcashctl--wallet listaccounts`）
+    ![查看账户](images/wallet-guides/cn/6-1-2.png)   
+  3. 获取抗量子特性地址（地址以`Hb`开头，命令： `hcashctl --wallet getnewaddress postquantum`） 
+    ![获取地址](images/wallet-guides/cn/6-1-3.png)   
+  4. 向抗量子特性地址转账，转账发起者可以是抗量子特性账户，也可以是非抗量子账户（命令： `hcashctl --wallet sendtoaddress “Hb开头地址” “金额”`，返回值为： 交易ID）  
+    ![转账](images/wallet-guides/cn/6-1-4.png) 
   5. 查看账户金额变动（命令：`hcashctl --wallet getbalance`，如果转账交易发送成功， postquantum 账户下可看到该笔金额处`unconfirmed`状态， 等待更多区块确认）  
+    ![查看金额变动](images/wallet-guides/cn/6-1-5.png)
   6. 抗量子特性账户向其他地址转账，收钱地址可以是抗量子地址，也可以是非抗量子地址（命令：`hcashctl --wallet sendfrom “postquantum” “收钱地址” “金额” `，返回值为：交易ID）  
-  7. 查看收钱地址金额变动（命令： `hcashctl --wallet getbalance`，如果转账交易发送成功， 收钱账户下可看到该笔金额处于`unconfirmed` 状态，等待更多区块确认）
+    ![转账](images/wallet-guides/cn/6-1-6.png)  
+  7. 查看收钱地址金额变动（命令： `hcashctl --wallet getbalance`，如果转账交易发送成功， 收钱账户下可看到该笔金额处于`unconfirmed` 状态，等待更多区块确认）  
+    ![查看金额变动](images/wallet-guides/cn/6-1-7.png)  
 
 ### 7. 恢复钱包  
 如果因为种种原因导致钱包不可用，只要保存了钱包的种子，就可以把钱包恢复回来。步骤如下图所示：  
 1. 点击创建钱包  
+![](images/wallet-guides/cn/)
 2. 点击恢复钱包  
 3. 设置密码  
 4. 使用之前保存的钱包种子恢复钱包  
