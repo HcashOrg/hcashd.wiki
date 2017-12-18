@@ -10,13 +10,17 @@
 
 ### 2. 创建钱包  
 1. 选择创建钱包  
-![创建钱包](images/wallet-guides/cn/2-1-1.png)
+![钱包登录界面](images/wallet-guides/cn/2-1-1.png)
+![创建钱包](images/wallet-guides/cn/2-1-2.png)
 
 2. 设置钱包密码
+![设置密码](images/wallet-guides/cn/2-2-1.png)
 
 3. 复制钱包种子，并把钱包种子妥善保存，以后恢复钱包需要使用钱包种子
+![保存种子](images/wallet-guides/cn/2-3-1.png)
 
 4. 创建钱包成功后，进入到钱包主界面
+![钱包主界面](images/wallet-guides/cn/2-4-1.png)
 
 ### 3. 通过两种方法获取测试使用的Hcash
 
