@@ -18,7 +18,7 @@
 
 * Download and build hcashwallet  
   ```
-  git clone https://github.com/HcashOrg/hcashwallet 	$GOPATH/src/github.com/HcashOrg/hcashwallet
+  git clone https://github.com/HcashOrg/hcashwallet $GOPATH/src/github.com/HcashOrg/hcashwallet
   cd $GOPATH/src/github.com/HcashOrg/hcashwallet
   glide install
   go install $(glide nv)
