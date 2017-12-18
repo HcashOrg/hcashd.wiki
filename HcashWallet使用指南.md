@@ -1,24 +1,15 @@
-HcashWallet GUI 主链测试版本使用指南
-====================================
+## HcashWallet GUI 主链测试版本使用指南
 
-声明：HcashWallet
-GUI主链测试版本仅供主链测试使用，挖矿产生的Hcash，以及在钱包中所产生的交易都仅供测试使用。
+声明：HcashWallet GUI主链测试版本仅供主链测试使用，挖矿产生的Hcash，以及在钱包中所产生的交易都仅供测试使用。
 
-1.  下载HcashWallet GUI版本钱包
+### 1. 下载HcashWallet GUI版本钱包  
+ 请到地址：[*https://github.com/HcashOrg/hcashwallet/releases*](https://github.com/HcashOrg/hcashwallet/releases)下载最新版本的HcashWallet GUI钱包。  
+  + Windows\_X64版本仅用于在64位Windows中运行
+  + Windows\_X86版本仅用于在32位Windows中运行
+  + MacOS版本仅用于在MacOS中运行
 
-> 请到地址：[*https://github.com/HcashOrg/hcashwallet/releases*](https://github.com/HcashOrg/hcashwallet/releases)
-> 下载最新版本的HcashWallet GUI钱包。
->
-> Windows\_X64版本仅用于在64位Windows中运行
->
-> Windows\_X86版本仅用于在32位Windows中运行
->
-> MacOS版本仅用于在MacOS中运行
-
-1.  创建钱包
-
-> 步骤1：选择创建钱包
->
+### 2. 创建钱包  
+1. 选择创建钱包
 > ![](media/image1.png){width="2.0329669728783903in"
 > height="1.3731353893263343in"}
 >
