@@ -67,8 +67,12 @@ Hcash主链底层代码已经支持抗量子加密特性，同时也兼容非抗
 ### 7. 恢复钱包  
 如果因为种种原因导致钱包不可用，只要保存了钱包的种子，就可以把钱包恢复回来。步骤如下图所示：  
 1. 点击创建钱包  
-![](images/wallet-guides/cn/)
+![创建钱包](images/wallet-guides/cn/7-1-1.png)  
 2. 点击恢复钱包  
+![恢复钱包](images/wallet-guides/cn/7-1-2.png)  
 3. 设置密码  
+![设置密码](images/wallet-guides/cn/7-1-3.png)  
 4. 使用之前保存的钱包种子恢复钱包  
+![恢复钱包](images/wallet-guides/cn/7-1-4.png)  
 5. 然后点击“下一步”，再点击“恢复”即可  
+![确认](images/wallet-guides/cn/7-1-5.png)  
