@@ -1,4 +1,4 @@
-## HcashWallet GUI 主链测试版本使用指南
+## HcashWallet GUI 主链测试版本用户使用指南
 
 声明：HcashWallet GUI主链测试版本仅供主链测试使用，挖矿产生的Hcash，以及在钱包中所产生的交易都仅供测试使用。
 
