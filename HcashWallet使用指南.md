@@ -10,7 +10,8 @@
 
 ### 2. 创建钱包  
 1. 选择创建钱包  
-![钱包登录界面](images/wallet-guides/cn/2-1-1.png)
+![钱包登录界面](images/wallet-guides/cn/2-1-1.png)  
+
 ![创建钱包](images/wallet-guides/cn/2-1-2.png)
 
 2. 设置钱包密码
