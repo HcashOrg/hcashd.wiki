@@ -75,4 +75,3 @@ Hcash主链底层代码已经支持抗量子加密特性，同时也兼容非抗
 4. 使用之前保存的钱包种子恢复钱包  
 ![恢复钱包](images/wallet-guides/cn/7-1-4.png)  
 5. 然后点击“下一步”，再点击“恢复”即可  
-![确认](images/wallet-guides/cn/7-1-5.png)  
