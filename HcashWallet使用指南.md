@@ -26,7 +26,10 @@
 
 + **方法一**：使用PoW挖矿  
   1. 设置CPU PoW挖矿线程数  
+    ![设置CPU PoW挖矿线程数](images/wallet-guides/cn/3-1-1.png)  
   2. 点击启动按钮，启动CPU挖矿  
+    ![开始挖矿](images/wallet-guides/cn/3-2-1.png)
+
 + **方法二**: 向开发者请求测试用的Hcash  
 请把你的hcash钱包地址发送到hypercash@qq.com或者hypercashcn@gmail.com(两个邮箱发送其中一个即可)，收到邮件后，Hcash研发团队将会向你的地址发送100个hcash以供测试。
 
@@ -34,9 +37,10 @@
 PoS购票所花的Hcash，并不是转账给任何人，这些Hcash，还是归你所有，只是被暂时锁定，以后会自动归还。PoS购票仅仅需要花费非常少量的交易费用。  
 
 PoS购票后，如果你的投票被选中，你将会有一笔PoS挖矿奖励。
-
+![](images/wallet-guides/cn/4-1-1.png)  
+![](images/wallet-guides/cn/4-1-2.png)    
 ### 5. 转账交易
-
+![](images/wallet-guides/cn/)
 ### 6. 测试抗量子功能特性  
 Hcash主链底层代码已经支持抗量子加密特性，同时也兼容非抗量子加密特性，用户可以自主选择，在这两种特性中灵活选择。主要体现在，抗量子特性的钱包地址是以“Hb”开头，其他钱包地址是非抗量子特性。用户可以在抗量子特性或者非抗量子特性的钱包地址中灵活转移Hcash。
 > + 目前，**抗量子特性功能**需要通过**命令行**来执行。  
