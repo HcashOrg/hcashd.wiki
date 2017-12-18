@@ -22,7 +22,7 @@ Please send your hcash wallet address to **hypercash@qq.com** or **hypercashcn@g
 > Note: Fees for buying PoS ticket is only locking, it will return and can be spendable after 40960 key blocks. After your ticket is selected, you will receive PoS reward.
 ### 5. Transfer Hcash
 ### 6. Test Post-Quantum feature  
-Hcash mainnet supports post-quantum feature which is more secure. Hcash mainnet is flexible that it supports both Post-Quantum and unPost-Quantum features. HcashWallet address with prefix “Hb” is used for post-quantum feature, and HcashWallet address with prefix “Hs” is used for unpost-quantum features. Currently, Post-Quantum feature is only running on console window.
+Hcash mainnet supports post-quantum feature which is more secure. Hcash mainnet is flexible that it supports both Post-Quantum and unPost-Quantum features. HcashWallet address with prefix "Hb" is used for post-quantum feature, and HcashWallet address with prefix “Hs” is used for unpost-quantum features. Currently, Post-Quantum feature is only running on console window.
 1. Go into console window  
 2. list wallet post-quantum account (default account name for post-quantum: `postquantum`, command: `hcashctl --wallet listaccounts`)  
 3. Get Post-Quantum wallet address: (Post-Quantum address is with prefix "Hb". Command:` hcashctl --wallet getnewaddress "postquantum"`)
