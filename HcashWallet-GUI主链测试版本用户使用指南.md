@@ -30,7 +30,7 @@
     ![开始挖矿](images/user-guides/wallet-gui/cn/3-2-1.png)
 
 #### 方法二: 向开发者请求测试用的Hcash  
-请把你的hcash钱包地址发送到hypercash@qq.com或者hypercashcn@gmail.com(两个邮箱发送其中一个即可)，收到邮件后，Hcash研发团队将会向你的地址发送100个hcash以供测试。
+请把你的hcash钱包地址发送到hypercash@qq.com或者hypercashcn@gmail.com(两个邮箱发送其中一个即可)，收到邮件后，Hcash研发团队将会向你的地址发送100个hcash以供测试。注意，发送的Hcash只能用于主链的测试链。
 
 ### 4. PoS投票以及PoS挖矿  
 PoS购票所花的Hcash，并不是转账给任何人，这些Hcash，还是归你所有，只是被暂时锁定，以后会自动归还。PoS购票仅仅需要花费非常少量的交易费用。  
