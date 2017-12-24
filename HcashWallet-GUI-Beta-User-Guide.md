@@ -36,9 +36,9 @@ Please send your hcash wallet address to  **hypercashcn@gmail.com** . And then D
 ### 5. Transfer Hcash
 ![transfer](images/user-guides/wallet-gui/en/5-1-1.png)  
 ### 6. Test Post-Quantum feature  
-Hcash mainnet supports post-quantum feature which is more secure. Hcash mainnet is flexible that it supports both Post-Quantum and unPost-Quantum features. HcashWallet address with prefix "Hb" is used for post-quantum feature, and HcashWallet address with prefix "Hs" is used for unpost-quantum features. 
+Hcash mainnet supports Post-Quantum feature which is more secure. Hcash mainnet is flexible that it supports both Post-Quantum and unPost-Quantum features. There are two accounts in HcashWallet: one is general account which doesn't support Post-Quantum feature, the other is Post-Quantum account which supports Post-Quantum feature. HcashWallet address of general account has prefix "Hs". And HcashWallet address of Post-Quantum has prefix "Hb".
 
-The size of post-quantum signature is larger than ECDSA signature, thus the transaction fees is also bigger than general ones. Users can click ```in``` or ```out``` to transfer Hcash between general account and post-quantum account. 
+The size of Post-Quantum signature is larger than ECDSA signature, thus the transaction fees is also more expensive than general ones. Users can click ```in``` or ```out``` to transfer Hcash between general account and Post-Quantum account. 
 
 > ![poat-quantum](images/user-guides/wallet-gui/en/6-1-1.png) 
 
