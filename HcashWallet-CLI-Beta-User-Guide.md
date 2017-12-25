@@ -29,21 +29,43 @@
 hcashwallet --create
 ```
 
+![create wallet-1](images/user-guides/wallet-gui/en/8-1-1.png)
+
+Input your wallet password and confirm it.
+
+![create wallet-2](images/user-guides/wallet-gui/en/8-1-2.png)
+
+Input ```n``` or ```no```
+
+![create wallet-3](images/user-guides/wallet-gui/en/8-1-3.png)
+
+Input ```n``` or ```no```
+
+![create wallet-4](images/user-guides/wallet-gui/en/8-1-4.png)
+
 Note: Please save the seed in a secrete place for wallet recovery.
+
+![create wallet-5](images/user-guides/wallet-gui/en/8-1-5.png)
+
+Input ```OK``` to complete wallet creation.
 
 ### Start hcashwallet and hcashd  
 * Start hcashd  
   ```bash
   hcashd
   ```
+  ![Run hcashd](images/user-guides/wallet-gui/en/8-1-14.png)
 * Start hcashwallet  
   ```bash
   hcashwallet --pass="your password"
   ```
+  ![Run hcashwallet](images/user-guides/wallet-gui/en/8-1-6.png)
+
 ### Query the account balance  
 ```bash
 hcashctl --wallet getbalance
 ```
+![Query balance](images/user-guides/wallet-gui/en/8-1-7.png)
 
 This produces information for three accounts: the default account, the post-quantum account, and the imported account.
 
@@ -65,6 +87,7 @@ In the output of this command:
 ```bash
 hcashctl --wallet getnewaddress "accountname"
 ```
+![Get new address](images/user-guides/wallet-gui/en/8-1-8.png)
 
 The addresses for the default account are prefixed by `Hs`, and for the post-quantum account prefixed by `Hb`
 
@@ -72,6 +95,7 @@ The addresses for the default account are prefixed by `Hs`, and for the post-qua
 ```bash
 hcashctl --wallet sendfrom "accountname" "toaddress" amount
 ```
+![Transfer](images/user-guides/wallet-gui/en/8-1-9.png)
 where fields are defined as  
 
 |         field | meaning                                  |
@@ -84,6 +108,7 @@ where fields are defined as
 ```bash
 hcashctl --wallet purchaseticket "fromaccount" spendlimit minconf=1 "ticketaddress" numtickets
 ```
+![Purchase tickets](images/user-guides/wallet-gui/en/8-1-10.png)
 where fields are defined as  
 
 |           field | meaning                                  |
@@ -112,6 +137,7 @@ where `XXXX` is a new address obtained by the user.
 ```bash
 hcashctl setgenerate true X
 ```
+![Run mining](images/user-guides/wallet-gui/en/8-1-11.png)
 
 `X` represents the number of threads used for mining.
 
@@ -119,13 +145,26 @@ hcashctl setgenerate true X
 ```bash
 hcashctl gethashespersec
 ```
+![Query speed](images/user-guides/wallet-gui/en/8-1-12.png)
 #### Turn off mining  
 ```bash
 hcashctl setgenerate false
 ```
-
+![Stop mining](images/user-guides/wallet-gui/en/8-1-13.png)
 ### Recovery wallet
 ```bash
 hcashwallet --create
 ```
-Input your seed and you can recovery your wallet
+![create wallet-1](images/user-guides/wallet-gui/en/8-1-1.png)
+
+Input your wallet password and confirm it.
+
+![create wallet-2](images/user-guides/wallet-gui/en/8-1-2.png)
+
+Input ```n``` or ```no```
+
+![create wallet-3](images/user-guides/wallet-gui/en/8-1-3.png)
+
+Input ```y``` or ```yes```, and then input your seed
+
+![create wallet-6](images/user-guides/wallet-gui/en/8-1-15.png)

@@ -28,7 +28,25 @@
 hcashwallet --create
 ```
 
+![创建钱包命令行-1](images/user-guides/wallet-gui/cn/8-1-1.png)
+
+输入以及确认钱包密码
+
+![创建钱包命令行-2](images/user-guides/wallet-gui/cn/8-1-2.png)
+
+输入```n```或者```no```
+
+![创建钱包命令行-3](images/user-guides/wallet-gui/cn/8-1-3.png)
+
+输入```n```或者```no```
+
+![创建钱包命令行-4](images/user-guides/wallet-gui/cn/8-1-4.png)
+
 注意：请将seed抄写下来，以备钱包恢复
+
+![创建钱包命令行-5](images/user-guides/wallet-gui/cn/8-1-5.png)
+
+输入```OK```完成钱包的创建
 
 ### 运行hcashd和hcashwallet
 
@@ -36,16 +54,19 @@ hcashwallet --create
   ```bash
   hcashd
   ```
+  ![运行hcashd](images/user-guides/wallet-gui/cn/8-1-14.png)
 
 * 运行hcashwallet
   ```bash
   hcashwallet --pass="your password"
   ```
+  ![运行hcashwallet](images/user-guides/wallet-gui/cn/8-1-6.png)
 
 ### 查询账户余额
 ```bash
 hcashctl --wallet getbalance
 ```
+![查询余额](images/user-guides/wallet-gui/cn/8-1-7.png)
 
 输出三个账户，一个是默认账户，一个是抗量子账户，还有一个是导入账户。
 
@@ -67,12 +88,16 @@ hcashctl --wallet getbalance
 ```bash
 hcashctl -–wallet getnewaddress "accountname"
 ```
+![获取收款地址](images/user-guides/wallet-gui/cn/8-1-8.png)
+
 默认账户的地址前缀是`Hs`，抗量子账户的地址前缀是`Hb`
 
 ### 转账
 ```bash
 hcashctl --wallet sendfrom "accountname" "toaddress" amount
 ```
+![转账](images/user-guides/wallet-gui/cn/8-1-9.png)
+
 |         field | meaning   |
 | ------------: | :-------- |
 | `accountname` | 用于付款的账户名称 |
@@ -83,6 +108,8 @@ hcashctl --wallet sendfrom "accountname" "toaddress" amount
 ```bash
 Hcashctl --wallet purchaseticket "fromaccount" spendlimit minconf=1 "ticketaddress" numtickets
 ```
+![购票](images/user-guides/wallet-gui/cn/8-1-10.png)
+
 |           field | meaning           |
 | --------------: | :---------------- |
 |   `fromaccount` | 用于购票的账户，目前只支持默认账户 |
@@ -95,11 +122,11 @@ Hcashctl --wallet purchaseticket "fromaccount" spendlimit minconf=1 "ticketaddre
 
 #### 设置挖矿奖励地址
   要在配置文件中设置挖矿奖励地址，不同操作系统下配置文件的路径有所区别。
-  
+
 + Win10的配置文件路径为：`~/AppData/Local/Hcashd/hcashd.conf`
 + Linux的配置文件路径为：`~/.hcashd/hcashd.conf`
 + Mac的配置文件路径为：`~/Library/Application Support/Hcashd/hcashd.conf`
-  
+
 在配置文件的末尾加入一行  `miningaddr=XXXX`
   `XXXX`为用户获取的新地址
 
@@ -107,6 +134,9 @@ Hcashctl --wallet purchaseticket "fromaccount" spendlimit minconf=1 "ticketaddre
   ```bash
   hcashctl setgenerate true X
   ```
+
+![开启挖矿](images/user-guides/wallet-gui/cn/8-1-11.png)
+
   `X`表示挖矿开启的线程数
 
 #### 查询挖矿速率
@@ -114,13 +144,30 @@ Hcashctl --wallet purchaseticket "fromaccount" spendlimit minconf=1 "ticketaddre
   hcashctl gethashespersec
   ```
 
+![查询挖矿速率](images/user-guides/wallet-gui/cn/8-1-12.png)
+
 #### 关闭挖矿
   ```bash
   hcashctl setgenerate false
   ```
 
+![关闭挖矿](images/user-guides/wallet-gui/cn/8-1-13.png)
+
 ### 恢复钱包
 ```bash
 hcashwallet --create
 ```
-输入seed即可恢复
+
+![创建钱包命令行-1](images/user-guides/wallet-gui/cn/8-1-1.png)
+
+输入以及确认钱包密码
+
+![创建钱包命令行-2](images/user-guides/wallet-gui/cn/8-1-2.png)
+
+输入```n```或者```no```
+
+![创建钱包命令行-3](images/user-guides/wallet-gui/cn/8-1-3.png)
+
+输入```y```或者```yes```，回车后再输入seed就能完成钱包的恢复
+
+![创建钱包命令行-6](images/user-guides/wallet-gui/cn/8-1-15.png)
